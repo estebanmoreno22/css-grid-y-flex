@@ -1,0 +1,378 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    background: #B0B0B0;
+    align-items: center;
+    padding: 30%;
+    text-align: center;
+    padding: 2%;
+    color: #4682B4;
+    justify-content: space-around;
+}
+
+.logo{
+    width: 30%;
+    height: auto;
+    margin-left: 80px;
+    align-self: center;
+}
+
+.logo img{
+    width: 50%;
+    height: 50%;
+    border-radius: 5%;
+    margin-bottom: 50%;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #4682B4;
+    padding: 10px 0;
+    justify-content: right;
+    font-size: 14px;
+    align-items: center;
+    margin-right: 20px;
+    height: 30%;
+    width: 100%;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #B0B0B0;
+    text-decoration: underline;
+}
+
+.banner{ 
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 20%;
+    margin-bottom: 2%;
+}
+
+.promo{ 
+    background: #B0B0B0;
+    padding: 15%;
+    border: 2px solid #4682B4;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo p{
+    font-size: large;
+    justify-content: center;
+    display: flex;
+}
+
+.banner img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.promo button{
+    display: inline-block;
+    padding: 10px;
+    margin-top: 15px;
+    background: #4682B4;
+    border: none;
+    cursor: pointer;
+    justify-content: center;
+    transition: all 0.5s ease-in-out;
+}
+
+.promo button:hover{
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+}
+
+.paisajes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px; 
+    padding: 40px;
+    background-color: #B0B0B0;
+    border-radius: 10px;
+    border: solid #4682B4;
+}
+
+.paisajes .promo {
+    text-align: center;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.paisajes .dos:hover {
+    transform: scale(1.05);
+}
+
+.paisajes details {
+    margin-top: 8px;
+    background: #f4f4f4;
+    border: 1px solid #4682B4;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.paisajes summary {
+    font-weight: bold;
+    color: #4682B4;
+    cursor: pointer;
+    list-style: none;
+}
+
+.paisajes details[open] {
+    background: #eaf3f9;
+}
+
+.paisajes details p {
+    margin-top: 6px;
+    color: #333;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.paisajes:hover{
+    transform: scale(1);
+    transition: all 0.4s ease-in-out;
+}
+
+.paisajes img {
+    width: 220px;   
+    height: 150px;  
+    object-fit: cover; 
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.paisajes img:hover {
+    transform: scale(1.1);
+    transition: all 0.5s ease-in-out;
+}
+
+.cursos{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+    background-color: #B0B0B0;
+    margin-top: 20px;
+}
+
+.cursos img{
+    width: 250px;
+}
+
+.dt {
+    margin-bottom: 5%;
+    display: grid;
+    grid-template-columns: 200px 1fr 1fr;
+    gap: 10px;
+}
+
+.foto {
+    height: auto;
+    width: 200px;
+    border: 2px solid #4682B4;
+    text-align: center;
+}
+.foto:hover {
+    transform:  scale(1.1);
+}
+
+.foto img {
+    width: 200px;
+    height: 200px;
+}
+
+.perfil {
+    background: #B0B0B0;
+    padding: 20px;
+    border-radius: 10px;
+    margin-left: 20px; 
+    text-align: center;
+    border-radius: 10px;
+    border: #4682B4;
+}
+
+.logros {
+    background: #4682B4;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    height: 100%;
+    text-align:center ;
+}
+
+.perfil h3 {
+    margin: 40px 0;
+    justify-content: center;
+    text-align: center;
+}
+
+.perfil p {
+    margin: 20px 40px;
+    text-align: center;
+}
+
+.logros h3 {
+    background: #4682B4;
+    text-align: center;
+    margin: 20px 40px;
+}
+
+footer {
+    background-color: #88a2bd;
+    color: white;
+    padding: 5%;
+    margin-top: 15%;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2%;
+}
+
+.footer-col h3 {
+    margin-bottom: 4%;
+    font-size: 1.1rem;
+    color: #4a90e2;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 3%;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: #ecf0f1;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #4a90e2;
+}
+
+.footer-col p {
+    margin: 5px 0;
+}
+
+.social {
+    margin-top: 4%;
+}
+
+.social a img {
+    width: 8%;
+    margin-right: 10px;
+    transition: transform 0.3s;
+}
+
+video{
+    width: 100%;
+    border-radius: 5%;
+    height: auto;
+    transition: all 0.5s ease-in-out;
+}
+
+video:hover{
+    transform: scale(1.1);
+    transition: all 0,5s ease-in-out;
+}
+
+@media (max-width: 992px) {
+    header {
+        grid-template-columns: 1fr; 
+        text-align: center;
+    }
+
+    .logo {
+        width: 100px;
+        margin: 0 auto;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .banner {
+        grid-template-columns: 1fr; 
+        border-radius: 5%;
+    }
+
+    .dt {
+        grid-template-columns: 1fr; 
+        text-align: center;
+
+    }
+
+    .cursos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .paisajes {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .paisajes img {
+        width: 100%;
+        height: auto;
+    }
+
+    .cursos {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .social a img {
+        width: 25px;
+    }
+}

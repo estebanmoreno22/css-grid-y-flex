@@ -1,0 +1,59 @@
+.paisajes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* tres columnas */
+    gap: 40px; /* separación entre imágenes */
+    padding: 40px;
+    background-color: #B0B0B0;
+    border-radius: 10px;
+    border: solid #4682B4;
+}
+
+.paisajes .card {
+    text-align: center;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.paisajes .card:hover {
+    transform: scale(1.05);
+}
+
+.paisajes img {
+    width: 220px;   /* más pequeñas */
+    height: 150px;  /* altura fija */
+    object-fit: cover; /* recorta proporcionalmente */
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* detalles */
+.paisajes details {
+    margin-top: 8px;
+    background: #f4f4f4;
+    border: 1px solid #4682B4;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.paisajes summary {
+    font-weight: bold;
+    color: #4682B4;
+    cursor: pointer;
+    list-style: none;
+}
+
+.paisajes details[open] {
+    background: #eaf3f9;
+}
+
+.paisajes details p {
+    margin-top: 6px;
+    color: #333;
+    font-size: 13px;
+    line-height: 1.4;
+}
